@@ -82,8 +82,8 @@ function resetGame() {
 
 // Corridor breedte variabel op tijd, stopt met krimpen vanaf 35 seconden
 function getCorridorWidth() {
-  const startWidth = 80;
-  const minWidth = 40;
+  const startWidth = 40;
+  const minWidth = 10;
   const maxTime = 35; // max tijd waarop corridor blijft krimpen
 
   let t = Math.min(timeAlive, maxTime);
